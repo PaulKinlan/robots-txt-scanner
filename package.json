@@ -12,10 +12,10 @@
   "license": "ISC",
   "dependencies": {
     "adm-zip": "^0.6.1",
-    "better-sqlite3": "^11.9.1",
+    "better-sqlite3": "^13.2.0",
     "node-fetch": "^3.3.2",
-    "p-queue": "^8.1.0",
+    "p-queue": "^10.0.0",
     "robots-parser": "^3.0.1",
-    "yargs": "^17.7.2"
+    "yargs": "^18.2.0"
   }
 }
